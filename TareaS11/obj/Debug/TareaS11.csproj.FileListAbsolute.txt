@@ -1,0 +1,8 @@
+C:\Users\Juape\source\repos\TareaS11\TareaS11\bin\Debug\TareaS11.exe.config
+C:\Users\Juape\source\repos\TareaS11\TareaS11\bin\Debug\TareaS11.exe
+C:\Users\Juape\source\repos\TareaS11\TareaS11\bin\Debug\TareaS11.pdb
+C:\Users\Juape\source\repos\TareaS11\TareaS11\obj\Debug\TareaS11.csproj.AssemblyReference.cache
+C:\Users\Juape\source\repos\TareaS11\TareaS11\obj\Debug\TareaS11.csproj.CoreCompileInputs.cache
+C:\Users\Juape\source\repos\TareaS11\TareaS11\obj\Debug\TareaS11.exe
+C:\Users\Juape\source\repos\TareaS11\TareaS11\obj\Debug\TareaS11.pdb
+C:\Users\Juape\source\repos\TareaS11\TareaS11\obj\Debug\TareaS11.exe.config
